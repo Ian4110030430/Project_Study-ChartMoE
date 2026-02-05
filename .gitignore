@@ -147,7 +147,7 @@ cython_debug/
 # project-specific
 output/
 debug*/
-results/
+results/**/*.json
 
 # cache root
 cache/
