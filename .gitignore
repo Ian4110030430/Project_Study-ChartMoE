@@ -170,3 +170,4 @@ chartmoe/train/ckpt/*
 chartmoe/train/data/*.json
 chartmoe/train/data/ChartMoE-Align
 chartmoe/train/data/SFT
+chartmoe/train/data/ChartQA
