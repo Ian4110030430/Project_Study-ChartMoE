@@ -4,8 +4,8 @@
     URL: https://arxiv.org/abs/2409.03277
 """
 # Model
-ChartMoE_HF_PATH = 'IDEA-FinAI/chartmoe'
+ChartMoE_HF_PATH = '/content/drive/Othercomputers/我的筆記型電腦/Google Drive/Project_Study-ChartMoE/chartmoe/train/ckpt/internlm-xcomposer2-vl-1_8b'
 
 # Data
-ChartQA_ROOT = '/path/to/ChartQA/'
-ChartQA_TEST_IMG_ROOT = '/path/to/ChartQA/test/png/'
+ChartQA_ROOT = '/content/drive/Othercomputers/我的筆記型電腦/Google Drive/Project_Study-ChartMoE/chartmoe/train/data/ChartQA/'
+ChartQA_TEST_IMG_ROOT = '/content/drive/Othercomputers/我的筆記型電腦/Google Drive/Project_Study-ChartMoE/chartmoe/train/data/ChartQA/test/png/'
