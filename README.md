@@ -3,6 +3,7 @@
 - github: [DataArcTech/ChartMoE](https://github.com/DataArcTech/ChartMoE)
 - model: [IDEA-FinAI/chartmoe](https://huggingface.co/IDEA-FinAI/chartmoe)
 - datasets: [Coobiw/ChartMoE-Data](https://huggingface.co/datasets/Coobiw/ChartMoE-Data)
+- ChartQA: [HuggingFaceM4/ChartQA](https://huggingface.co/datasets/HuggingFaceM4/ChartQA)
 
 ## Project Progress
 #### Baseline: [internlm/internlm-xcomposer2-vl-1_8b](https://huggingface.co/internlm/internlm-xcomposer2-vl-1_8b)
